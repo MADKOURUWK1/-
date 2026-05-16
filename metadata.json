@@ -1,0 +1,8 @@
+{
+  "name": "معزة بوت",
+  "description": "A funny chatbot webpage featuring 3D goat graphics. (M3za Bot)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

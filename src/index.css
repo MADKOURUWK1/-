@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #171717; /* Dark background */
+  overflow: hidden;
+  color: #e5e5e5;
+}
+
+.goat-3d-shadow {
+  box-shadow: 0 8px 0 0 rgba(22, 163, 74, 0.3), 0 15px 40px rgba(0,0,0,0.8);
+}
+
+.btn-3d {
+  transition: all 0.1s ease-in-out;
+  box-shadow: 0 4px 0 0 #14532d;
+}
+
+.btn-3d:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 0 #14532d;
+}
+
+.bot-msg-shadow {
+  box-shadow: -4px 4px 0 0 rgba(34, 197, 94, 0.15);
+}
+
+.user-msg-shadow {
+  box-shadow: 4px 4px 0 0 rgba(22, 163, 74, 0.4);
+}
